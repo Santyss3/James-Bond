@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>James Bond</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">James Bond</div>
+    <nav class="nav">
+      <a href="#banner">Inicio</a>
+      <a href="#vehiculos">Vehiculos</a>
+      <a href="#videos">Videos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="banner" id="banner">
+    <h1>¡Bienvenidos a James Bond!</h1>
+    <p>Videos demostraticos,Motos, Aviones y todo tipo de cosas</p>
+  </section>
+  <h1 >Vehiculos</h1>
+  <main class="productos" id="vehiculos">
+    <div class="producto">
+      <img src="triumph_edition_007_nttd.jpg"/>
+      
+      <p>Motocicleta usada en mis misiones <p>
+    </div>
+
+    <div class="producto">
+      <img src="tiger_900_bond_edition_007nuseum.jpg" alt="">
+    
+      <p>Motocicleta Tiger900, 007 Bond edition </p>
+    </div>
+
+    <div class="producto">
+      <img src="bond_cessna_aston_007jb.jpg" alt="">
+      
+      <p>Avion Cessna F172  Reims</p>
+    </div>
+    <div class="producto">
+      <img src="bond_bmw1200c (1).jpg" alt="">
+      
+      <p>Motocicleta Bmw1200c</p>
+    </div>
+  </main>
+    <h1>Videos</h1>
+  <main class="productos" id="videos">
+    <div class="productovideo">
+      <video controls>
+        <source src="Izabella Bikini Goldeneye This Morning ITV on display in James Bond 007 Museum Nybro Sweden - Bond Museum Nybro Sverige (720p, h264).mp4" type="video/mp4">
+          NO funciona
+    </video>
+      <p>TV<p>
+    </div>
+
+
+    <div class="productovideo">
+      <video controls>
+  <source src="007 Museum i Glasriket - Glasriket (720p, h264).mp4" type="video/mp4">
+  no funciona
+</video>
+      <p>007 museum</p>
+    </div>
+    <div class="productovideo">
+      <video controls>
+      <source src="Triumph Tiger 900 James Bond  007 edition from NO TIME TO DIE James Bond 007 Museet Nybro Sweden - Bond Museum Nybro Sverige (720p, h264).mp4" type="video/mp4">
+      no funciona
+    </video>
+
+      <p>Tiguer 900 James Bond</p>
+    </div>
+  </main>
+  <form action="main.php" method="post" class="formulario" id="contacto">
+    <h2>Contacto</h2>
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" name="nombre" required>
+    <br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+    <br>
+    <label for="mensaje">Mensaje:</label>
+    <textarea id="mensaje" name="mensaje" required></textarea>
+    <br>
+    <button type="submit">Enviar</button>
+  </form>
+  <footer class="footer">
+    <p>© 2025 James Bond  . Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
